@@ -1,0 +1,601 @@
+{
+  "PROJECT CODE(A unique alphanumeric identifier assigned to each project for internal tracking and reference purposes. It is generally mentioned at the beginning of the RFP document or in the project summary section.)": [
+    "TENDER SPECIFICATION NO. MD/WZ/06/PUR/1471",
+    "(Online No. 2021_MPPKV_129384_1)",
+    "Tender Specification Number MD/WZ/06/PUR/TS-1471 (Online No. 2021_MPPKV_129384_1)",
+    "TS No. MD / WZ / 06 / PUR / 1471"
+  ],
+  "PROJECT CATEGORY(Internal-This parameter indicates whether the project is internal, research-oriented, process improvement, or infrastructure-related, depending on internal usage)": [],
+  "PROJECT CATEGORY(Cust.Pr- It defines whether the project is customer-driven, client-specific, implementation, or service-based.)": [],
+  "PRODUCT DESCRIPTION": [
+    "FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX",
+    "Name of Work FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX",
+    "This specification covers design, engineering, manufacture, stage-inspection, testing and supply of DLMS Compliant A.C. Three Phase 4 Wire current rating 10-40 Amperes solid state (static) whole current electronic LT energy meters of accuracy class 1.0 with backlit LCD display and communication port for data downloading as per requirement given in this specification. The meters shall be supplied in a hinge type meter box made of transparent engineering plastic, which shall be weather proof having flame retardant properties conforming to relevant specification. The meter and hinge type meter box shall be supplied in suitable packing so as to withstand transit shocks during road transport."
+  ],
+  "CUSTOMER DELIVERY SCHEDULE": [
+    "Due date of submission of Tender (EMD in Envelop-A + Techno- Commercial Bid in Envelop-B) Physically 04.03.2021 up to 15:00 Hrs",
+    "Key Dates:-\nSr.\nTender Stage Particulars Date & Time\nNo.\n16.02.2021\n1 Publishing Date* Tender Purchase-online\nat 18.15 Hrs\n16.02.2021\n2 Document Download / Sale Start Date*\nat 18.30 Hrs\n3 Seek Clarification Start Date NOT APPLICABLE\n4 Seek Clarification End Date NOT APPLICABLE\n5 Pre-Bid Meeting Date* NOT APPLICABLE\n24.02.2021\n6 Bid Submission Start Date*\nat 11.00 Hrs\nSubmission of Bid 04.03.2021\n7 Bid Submission Closing Date*\nOnline at 15.00 Hrs\n05.03.2021\n8 Bid Opening Date*\nat 15.00 Hrs\n9. Financial Bid ( Envelope-C) Open Date Envelope-C (Price Bid) Will be informed later",
+    "The bidder shall require to complete the delivery in 4 installment. The first lot/ installment shall be supplied within 60 days from the date of issue of order (including date of issue) sent through email and subsequent lot(s) within next 45 days thereafter as under:\nSl. Lot Qty. To be delivered Delivery Schedule\nNo. No. in percentage\nst\n1 To be supplied within 60 days from the date of issue of\n1.\n25%\norder\nnd\n2 25%\n2. Within next 45 days after clearance of type testing\n3rd 25% Within next 45 days thereafter\n3.\n4th 25% Within next 45 days thereafter\n4.\ni. The period allowed for delivery of first lot shall include the time required for submission of\nsample, GTP & drawing and their evaluation / approval for production clearance , GTP &\ndrawing.\nii. After supply of first lot, samples drawn randomly from the lot shall be sent to the NABL\naccredited Lab viz. CPRI / ERDA / ERTL etc. for type tests and only after receipt of\nsatisfactory type test report clearance for delivery of balance quantity shall be given.\niii. The time taken by NABL Accredited Lab for the type tests shall not be counted in delivery\nperiod. However, in case of repeat type tests for any reasons the period of repeat type tests\nshall be counted in delivery schedule and no delivery extension shall the given in this count.\niv. In case of delay in testing of meters at NABL Lab and urgency of the meter the delivery of\nsecond & subsequent lots shall be rescheduled by the ED /CGM (Purchase)\nv. In case material under a lot is delivered beyond terminal date specified for the respective lot\n(s) penalty as per Penalty Clause of the purchase order shall be recoverable from the supplier.\nThe penalty shall be reckoned from the next date of the terminal date of respective lot(s) to\nthe actual delivery.\nvi. In case terminal date for a lot falls on a holiday it will be shifted to the next working day.\nvii. The purchase shall reserve the right to defer the supplies or reschedule the delivery of the\norder if required. The intimation shall be given in writing.\nviii. In case of delay in the part of purchaser in arranging the pre-despatch inspection or in issuing\nthe despatch Instruction beyond the time line prescribed, the same shall be specified by the\npurchaser in despatch Instructions and this period shall not be counted for calculation of\npenalty on account of delay in delivery.\nix. Early delivery of the material shall be preferred.\nx. Deferment of deliveries:- MPPKVVCL reserves the right to defer the supplies or reschedule\nthe delivery of the orders, if required. The intimation shall be given in writing."
+  ],
+  "DLMS / NON-DLMS": [
+    "FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 2 of 103)",
+    "TECHNICAL SPECIFICATIONS FOR DLMS COMPLIANT CATEGORY-C-2 LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT"
+  ],
+  "CT / PT RATIO": [],
+  "PRODUCT BIS LISCENSE": [
+    "It is compulsory that the offered LT meters shall bear BIS certification i.e. the meters shall be ISI marked and the bidder shall have to furnish valid ISI license along with the offer, which, if considered necessary, may be verified by the Purchaser.",
+    "The bidder must possess valid BIS license for ISI certification mark on offered meters and valid ISO 9001:2008 for certification of meter manufacturing, ISO 27001:2005/2013 for information security management system and ISO 14001-2004 for environmental management system on the date of opening of meter. Submission of Notary attested photocopy of these documents is compulsory otherwise the offer will be rejected.",
+    "(i) The bidder should have valid BIS licence for ISI certification mark on the offered meters, on the date of opening of tender. In absence of BIS licence for offered meter, the offer shall be outrightly rejected."
+  ],
+  "METER SERIAL NUMBER": [
+    "LCD segment check\n(a)\nMeter serial number",
+    "The CMRI software shall be suitable for available Analogic make/SANDS make CMRIs also having minimum memory capacity of 8MB SRAM and BIOS/OS on flash/EEPROM memory.",
+    "The communication software shall be capable to transfer the billing data and meter serial number required for automatic Spot Billing Machine to automatically generate the energy consumption bills at consumer premises without any human intervention after the data is collected by the CMRI."
+  ],
+  "INSPECTOR/CUSTOMER SEAL ON MASTER CARTONS(answer in yes or no)": [
+    "yes",
+    "The selected samples shall be sealed by at least 3-4 seals / stickers by the committee members. The selected samples shall be sent with complete details for type test and additional test/special tests as per specification at CPRI, Bhopal / ERTL / any third party NABL accredited test lab.",
+    "The meter shall be encapsulated designed or projection type, may have option to provide one single sealing hole capable to accommodate 02 nos. seal, 01 no. seal provide by manufacturer at its works and another seal will be provided by utility after testing.",
+    "Provision for sealing shall be made for both communication ports."
+  ],
+  "ORIGINAL DLMS TYPE TEST REPORT REQUIRED FOR CUSTOMER APPROVAL(answer in yes or no)": [
+    "yes",
+    "―Complete set of latest type test certificates for all the tests prescribed in relevant ISS with latest amendments along with DLMS confirmation test certificate as per IS: 15959 in respect of the offered energy meters from any of the NABL accredited laboratories for particular item/test shall only be considered. For this, duly Notarized photocopies of the type test reports along with approved drawing of type tested meters should be enclosed with the offer. The type test reports & DLMS Confirmation test report shall not be more than 2 years old as on the date of bid opening. The type test report shall clearly indicate the S. No. of meter, Model No., type of Body, type of registering counter. In case the type test report does not indicate the type of display of meter, it will be treated as invalid and the offer shall be rejected.",
+    "The type test certificates & DLMS Confirmation test certificate issued by the bidder’s own NABL accredited Testing Lab or their sister concern’s Lab. or Lab. having commercial relations with the bidder, who come under conflict of interest shall not be acceptable."
+  ],
+  "SPECIFIC APPROVED MAKE OF BOX": [],
+  "METER ENCLOSURE TYPE": [
+    "The meters shall be supplied in a hinge type meter box made of transparent engineering plastic, which shall be weather proof having flame retardant properties conforming to relevant specification.",
+    "ISI Marked, DLMS Compliant Category ‗C2‘, LT 3 Phase 4 Wire, 10-40 Amp, Accuracy class 1.0 Electronic Energy Meter No. 44600 727.85 1,00,000/- 10,000/- 05.03.2021 with LCD Display along with Transparent polycarbonate hinge type meter box.",
+    "All the meters shall be fitted in hinge type meter box made of transparent engineering plastic as per relevant Annexure-V(B)."
+  ],
+  "METER ENCLOSURE": [
+    "The Base of the meter should preferably be opaque so that internal circuitry and design are not visible from outside and hinge type meter box shall be fully transparent designed and constructed in a manner to avoid any danger during use under normal working condition including personal safety against electric shock.",
+    "The meter casing material should be glass reinforced, flame retardant, unbreakable engineering plastic material to ensure high reliability, long trouble free life, safety against electric shock, spread of fire and effects of excessive temperature. The material should be corrosion resistant, inert to chemicals, oxidizing agents, petro-chemical products, acids, salts and ultraviolet radiation. The meter chamber shall be dust proof and moisture proof.",
+    "The engineering plastic used shall conform to IS: 11731 besides meeting the test requirement of heat deflection test and as per IS 11000(Part2 sec1) for resistance to heat and fire as per glow wire test specified in the relevant standard."
+  ],
+  "COLOR OF ENCLOSURE COVER": [],
+  "COLOR OF METER": [],
+  "SPECIFIC APPROVED MAKE OF CT": [],
+  "SPECIFIC APPROVED MAKE OF TTB BETWEEN TENDER TO PPI": [],
+  "EXTERNAL CTs REQUIRED": [],
+  "TOD TIMING SLOTS": [
+    "The meter should be capable of registering the time-of-day energy (TOD) and maximum demand. The time registers shall be programmable by the purchaser. The meter should have in-built capacity to define up to 8 TOD. The meter should also have capacity to define multiple time zones within the registers. The change of the TOD time-period(s) or defining TOD registers should be possible through CMRI/Modem with special authenticated command from the BCS so that only authorized person(s) can make such changes."
+  ],
+  "TTB REQUIRED": [],
+  "GSM GPRS MODEM": [
+    "ISI Marked, DLMS Compliant, Category-C2, LT three phase four wire, 240 volt, class 1.0, 20-100 Amp , designed for over loading up to 120 Amps with accuracy guaranteed up to 120 amp static (electronic) trivector whole current LCD display energy meter with Box, having AMR compatibility for consumer metering along with GPRS enabled GSM modem suitable for meter end with software & accessories for the meter",
+    "3 Phase 4 Wire 40-200 Amp (Thread Through Composite) Trivector Energy Meter with GSM (GPRS Enabled) Modem No. 1334 203.70 1,00,000/- 5,000/- 17.11.2020",
+    "Remote Meter Reading option: It should be possible to read remote end meter using GSM/ GPRS infrastructure with configurable auto reading mode and manual mode."
+  ],
+  "MODEM CONFIGURATION": [
+    "ISI Marked, DLMS Compliant, Category-C2, LT three phase four wire, 240 volt, class 1.0, 20-100 Amp , designed for over loading up to 120 Amps with accuracy guaranteed up to 120 amp static (electronic) trivector whole current LCD display energy meter with Box, having AMR compatibility for consumer metering along with GPRS enabled GSM modem suitable for meter end with software & accessories for the meter",
+    "3 Phase 4 Wire 40-200 Amp (Thread Through Composite) Trivector Energy Meter with GSM (GPRS Enabled) Modem No. 1334 203.70 1,00,000/- 5,000/- 17.11.2020"
+  ],
+  "SYSTEM INTEGRATOR": [],
+  "APN": [],
+  "IP": [],
+  "PORT": [
+    "This specification covers design, engineering, manufacture, stage-inspection, testing and supply of DLMS Compliant A.C. Three Phase 4 Wire current rating 10-40 Amperes solid state (static) whole current electronic LT energy meters of accuracy class 1.0 with backlit LCD display and communication port for data downloading as per requirement given in this specification.",
+    "Meters shall have two numbers RS-232 communication port out of which one shall be galvanically isolated type and other D/RJ11 type for collection of data through the meter reading instrument and remote meter reading purpose.",
+    "Optical Port shall comply to IS15959 and shall have no physical access from outside the meter."
+  ],
+  "GPRS Mode": [],
+  "SIM": [],
+  "CIU REQUIRED": [],
+  "DCU REQUIRED": [],
+  "GENERAL ACCESSORIES": [],
+  "OTHER ACCESSORIES(PlasticSeals or CrimpingLugs or Hologram)": [
+    "The bidders are also required to submit 5 (Five) nos. samples of Polycarbonate numbered seals with these sample meters as per technical specifications requirement for evaluation purpose by the Committee.",
+    "ANNEXURE-V(C) Technical Specifications of Lash Wire Polycarbonate Meter Security Seals (referenced in index)"
+  ],
+  "CUSTOMER SUPPLIED(Seals or Hologram or Others or Cust Suppld Token)": [
+    "The meter shall be encapsulated designed or projection type, may have option to provide one single sealing hole capable to accommodate 02 nos. seal, 01 no. seal provide by manufacturer at its works and another seal will be provided by utility after testing.",
+    "The bidders are also required to submit 5 (Five) nos. samples of Polycarbonate numbered seals with these sample meters as per technical specifications requirement for evaluation purpose by the Committee."
+  ],
+  "COMMUNICATION CABLES": [],
+  "ZIG": [],
+  "MOUNTING SCREWS": [],
+  "MOUNTING CLAMPS": [],
+  "NUT & BOLTS": [],
+  "CMRI / HHU REQUIRED": [
+    "As the meters are DLMS Compliant therefore the CMRI & Base Computer Software of all the bidder shall be common i.e. CMRI & BCS can read, dump and view any DLMS Compliant Meter. Bidder shall demonstrate the same during testing/evaluation.",
+    "For the purpose of data security, the data transfer from the meter to CMRI/Modem and further to Base computer should be fully secured and any unauthorized attempt/change in data should be indicated on computer system. There should be multi level password on the base computer system and in the meter to prevent any unauthorized changes in configurable parameters, resetting of demand and tamper information.",
+    "The communication software shall be capable to transfer the billing data and meter serial number required for automatic Spot Billing Machine to automatically generate the energy consumption bills at consumer premises without any human intervention after the data is collected by the CMRI.",
+    "Common Meter Reading Instrument (CMRI) Software: The salient points of CMRI Software are mentioned below\na. Pre-programming the meter serial numbers in advance shall not be required.\nb. After successful downloading, indication shall be available on both meter and CMRI.\nc. Software shall be compatible with Windows/MS DOS Ver.6.22 operating system.\nd. The CMRI software shall be suitable for available Analogic make/SANDS make CMRIs also having minimum memory capacity of 8MB SRAM and BIOS/OS on flash/EEPROM memory.\ne. The communication software shall be capable to transfer the billing data and meter serial number required for automatic Spot Billing Machine to automatically generate the energy consumption bills at consumer premises without any human intervention after the data is collected by the CMRI."
+  ],
+  "LAPTOPS": [],
+  "ACHOOK / REF METERS": [],
+  "VENDING STATIONS/PC": [],
+  "SERVER": [
+    "The payment of particular lot supplied against the respective DI‘s shall be made only after the sample meters are got tested satisfactorily in Type / Acceptance tests at NABL accredited Lab and a confirmation from the head of the billing unit of the respective Discom in regard to submission and successful demonstration of billing interface with CCnB/RMS server."
+  ],
+  "CONTROL CABLES": [],
+  "ANY OTHER ACCESSORY": [],
+  "SEAL PRINTING DETAILS": [],
+  "LITERATURE / USER MANUAL(answer example-yes in soft copy)": [
+    "Printed literatures towards Technical Specifications etc.",
+    "All the relevant drawings shall be submitted immediately after placement of order for approval. One set of drawing, Descriptive Literature and instructions Manual for Erection, Commissioning and maintenance of the equipments ordered, shall be supplied to each consignee."
+  ],
+  "BCS & CMRI S/W CDs QTY. / RATIO": [
+    "The necessary base computer software (BCS) for this purpose shall be provided by the supplier with complete details.",
+    "The CMRI software shall be suitable for available Analogic make/SANDS make CMRIs also having minimum memory capacity of 8MB SRAM and BIOS/OS on flash/EEPROM memory."
+  ],
+  "TEST CERTIFICATE (HARD/SOFT)": [
+    "Each item of the lot should be tested by the supplier and routine test certificate in duplicate giving the result of all tests prescribed in the relevant ISS (as mentioned in the Technical Specification Schedule) for ordered items shall be submitted to the office of the Order placing Authority for approval along with the letter/ offer for inspection of the material.",
+    "The Bidders are required to invariably upload the valid documentary evidence of submission of online EMD (or EMD Exemption Certificate if applicable) in envelope-A without which online offer i.e., Envelopes-B & C shall not be opened.",
+    "The copy of valid BIS license, type test reports etc. as per tender requirement, if any."
+  ],
+  "ROUTINE TEST REPORT - SOFT COPY(required or not required)": [
+    "The manufacture shall carryout the all routine and acceptance test as stipulated in the relevant Indian standard at their works and result of these test will be submitted to this office for approval alongwith letter / offer for inspection.",
+    "Each item of the lot should be tested by the supplier and routine test certificate in duplicate giving the result of all tests prescribed in the relevant ISS (as mentioned in the Technical Specification Schedule) for ordered items shall be submitted to the office of the Order placing Authority for approval along with the letter/ offer for inspection of the material."
+  ],
+  "ANTENNA / SIM": [],
+  "APPROVALS REQUIRED(for GTP and Name Plate and Drawing)": [
+    "The period allowed for delivery of first lot shall include the time required for submission of sample, GTP & drawing and their evaluation / approval for production clearance , GTP & drawing.",
+    "All the relevant drawings shall be submitted immediately after placement of order for approval. One set of drawing, Descriptive Literature and instructions Manual for Erection, Commissioning and maintenance of the equipments ordered, shall be supplied to each consignee."
+  ],
+  "ANY RELEVANT MAIL WITH TENDER DEPARTMENT BETWEEN TENDER TO PPI": [],
+  "ULTRASONIC WELDING(required or not required)": [
+    "The meters shall have a case, which shall be ultrasonically welded to the meter base so that access to the internal parts should not be possible without breaking the meter case."
+  ],
+  "CHEMICAL WELDING(required or not required)": [],
+  "WARRANTY/ GUARANTEE PERIOD": [
+    "The Meters and CMRIs are to be guaranteed for 5½ years from the date of supply. The Power battery of the CMRI shall however be guaranteed for 2 Years from the date of supply."
+  ],
+  "SCOPE OF WORK (SUPPLY / INSTALLATION)": [
+    "The undersigned hereby tender and offer (subject to the Purchaser‘s conditions of tendering) the MP Paschim Kshetra Vidyut Vitaran Co. Ltd., Indore to supply the plant, machinery and materials and execute and do the several works and things which are described or referred to in the Details of Technical Particulars attached to tender document no. MD/WZ/06/PUR/1471 (e-Tender no. 2021_MPPKV_129384_1) and its enclosure and in Schedules to the side Details of Technical Particular copies of which are annexed here to and which under the terms thereof are to be supplied, executed and done by the contractor and to perform and observe the provisions and agreements or the part of the Purchase Order contained in or reasonable to be referred from the said tender documents for the sums and at the rates sets out in Schedule-I annexed here to.",
+    "Name of Work FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX",
+    "This specification covers design, engineering, manufacture, stage-inspection, testing and supply of DLMS Compliant A.C. Three Phase 4 Wire current rating 10-40 Amperes solid state (static) whole current electronic LT energy meters ... The meters shall be supplied in a hinge type meter box made of transparent engineering plastic..."
+  ],
+  "SCOPE OF PROJECT": [
+    "This specification covers design, engineering, manufacture, stage-inspection, testing and supply of DLMS Compliant A.C. Three Phase 4 Wire current rating 10-40 Amperes solid state (static) whole current electronic LT energy meters of accuracy class 1.0 with backlit LCD display and communication port for data downloading as per requirement given in this specification. The meters shall be supplied in a hinge type meter box made of transparent engineering plastic, which shall be weather proof having flame retardant properties conforming to relevant specification. The meter and hinge type meter box shall be supplied in suitable packing so as to withstand transit shocks during road transport.",
+    "It is not the intent to specify completely herein all the details of the design and construction material. However, the material shall conform in all respects to high standards of engineering, design and workmanship and shall be capable of performing in continuous commercial operation in a manner acceptable to the Purchaser, who will interpret the meanings of drawings and specification and shall have the right to reject any work or material which in his judgment is not in accordance therewith. The offered materials shall be complete with all components, accessories and required software‘s necessary for their effective and trouble free operation in the System for measurement of electricity supplied to the consumers."
+  ],
+  "ACCESSORIES TO BE BILLED(CMRI or HHT or Modem or Relay)": [
+    "The necessary base computer software (BCS) for this purpose shall be provided by the supplier with complete details. No separate cost will be borne by the purchaser on this account.",
+    "As the meters are DLMS Compliant therefore the CMRI & Base Computer Software of all the bidder shall be common i.e. CMRI & BCS can read, dump and view any DLMS Compliant Meter. Bidder shall demonstrate the same during testing/evaluation."
+  ],
+  "METER INSTALLATION LOCATION(Coastal or Non-Coastal)": [],
+  "SPECIAL REQUIREMENTS": [
+    "This bidding is open for manufacturers only (Joint Venture in any form shall not be allowed to participate) who provide satisfactory evidence that:-\ni. That they are qualified manufacturers who regularly manufacture the materials/ equipment of the type specified and have adequate technical knowledge and practical experience.\nii. That they do not anticipate change in the ownership during the proposed period of Purchase Order (if such a change is anticipated, the scope and effect thereof shall be defined).\niii. That they have adequate financial stability and status to meet the financial obligations pursuant to the scope of the assignments.\niv. That they have adequate plant and manufacturing capacity available to perform the assignment properly and expeditiously within the time period specified.\nv. The Bidder must be registered under GST Act and should produce copy of the GST registration certificate, failing which offer shall be rejected.",
+    "The bidder should have a minimum experience of 3 (three) years of design, manufacturing of energy meters and had supplied at least 6.25 lakhs energy meters directly to the Discoms/SEBs/Power Utilities in any state of country or through turnkey contractors to any of the Discoms of MP only in past 5 years.",
+    "The bidder must possess valid BIS license for ISI certification mark on offered meters and valid ISO 9001:2008 for certification of meter manufacturing, ISO 27001:2005/2013 for information security management system and ISO 14001-2004 for environmental management system on the date of opening of meter. Submission of Notary attested photocopy of these documents is compulsory otherwise the offer will be rejected.",
+    "The bidder should have certificate of Capability Maturity Model Integration (CMMI) Level 3 or higher issued by recognized body SEI (Software Engineering Institute). A Notary attested copy of the valid this certificate as on date of opening of tender shall be required to be submitted alongwith the offer.",
+    "For participation in the tender the bidder should have its own in-house NABL Laboratory in operation on the tender opening date for carrying out all routine and acceptance tests as prescribed in the relevant ISS. Bidder should also have separate testing arrangement for other additional test as specified in the instant tender specification. Documentary evidence of existence of such facilities will be required to be submitted with the tender.",
+    "Complete set of latest type test certificates for all the tests prescribed in relevant ISS with latest amendments along with DLMS confirmation test certificate as per IS: 15959 in respect of the offered energy meters from any of the NABL accredited laboratories for particular item/test shall only be considered.",
+    "The bidders (Regular & New) are required to submit two sample meters (one with Meter box and one without meter box) with details and make of major components used along with physical techno commercial bid prior to due date and time for submission of bid. The sample meter should carry firm‘s name, serial number, rating etc. The bidders are also required to submit 5 (Five) nos. samples of Polycarbonate numbered seals with these sample meters as per technical specifications requirement for evaluation purpose by the Committee. The offer shall not be considered for opening of its commercial & technical bids in case sample meters and sample seals are not submitted within scheduled date & time and the offer shall stand rejected."
+  ],
+  "PROCESS FEEDBACK (BY P.E.)": []
+}
+============================================================
+{
+  "PROJECT CODE(A unique alphanumeric identifier assigned to each project for internal tracking and reference purposes. It is generally mentioned at the beginning of the RFP document or in the project summary section.)": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 52 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 53 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 54 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 55 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 56 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 57 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 58 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 59 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 60 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 61 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 62 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 63 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 64 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 65 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 66 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 67 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 68 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 69 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 70 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 71 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 72 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 73 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 74 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 75 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1405 due on 27.09.2019 for ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 76 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1405 due on 27.09.2019 for ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 77 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 78 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 79 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 80 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 81 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 82 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 83 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 84 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 85 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 86 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 87 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 88 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 89 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 90 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 91 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 92 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 93 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 94 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 95 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 96 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 97 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 98 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 99 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 100 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 101 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 102 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 103 of 103)"
+  ],
+  "PROJECT CATEGORY(Internal-This parameter indicates whether the project is internal, research-oriented, process improvement, or infrastructure-related, depending on internal usage)": [],
+  "PROJECT CATEGORY(Cust.Pr- It defines whether the project is customer-driven, client-specific, implementation, or service-based.)": [],
+  "PRODUCT DESCRIPTION": [
+    "PRICE SCHEDULE FOR – FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX. (Filled Online Only)",
+    "Static whole current energy meter With LCD display register and Optical communication port for Consumer Metering in high impact strength, non-hydroscopic flame retardant engineering plastic base and transparent meter cover conforming to IS:13779/1999 & IS:15959 with latest amendments and as per detailed technical specification given in Annexure-V (A) meeting all the minimum requirement specified in GTP appended with tender document and duly fitted in Hinge type meter box made of engineering plastic as per specification given in Annexure-V(B), 5nos. lash wire polycarbonate seals with each meter as per specification given in Annexure-V(C) and 1 nos. CMRI with each lot of 2500 Meters or part thereof.",
+    "DLMS Compliant Category- C-2, ISI marked Class-1.0",
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC: 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731. Type test of material is required to be furnished along with the sample.",
+    "ANNEXURE-V(C) TECHNICAL SPECIFICATIONS OF LASH WIRE POLYCARBONATE METER SECURITY SEALS: 1. Seals should be made of high quality polycarbonate material and it should not be effected by boiling water etc. The seal must be able to withstand harsh environment indirect sunlight exposure. The seal should withstand heat resistance test at least for two Hours at 147 degree Celsius."
+  ],
+  "CUSTOMER DELIVERY SCHEDULE": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "SCHEDULE – IV (B) PART “B”: COMMERCIAL INFORMATION: 6. DELIVERY PERIOD Whether agreeable to Purchaser‘s Delivery Clause."
+  ],
+  "DLMS / NON-DLMS": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "The type test certificate for all tests as indicated in IS:13779-1999 (with latest amendments) and DLMS Conformance report as per IS:15959 (with latest amendments) shall be furnished along with the bid.",
+    "PRICE SCHEDULE FOR – FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) ... DLMS Compliant Category- C-2, ISI marked Class-1.0",
+    "ANNEXURE-V (D): VERIFICATION / TESTING OF METERS SUPPLIED: The selected samples shall be sent with complete details for type test and additional test/special tests and DLMS conformance test as per specification at CPRI, Bhopal /any third party NABL accredited test lab. The type test charges shall be borne and deposited by the supplier."
+  ],
+  "CT / PT RATIO": [
+    "28 CURRENT AND VOLTAGE CIRCUITS: ... PT less design shall be used for power supply to PCB. The meter design shall be based on CT or CT and shunt combination or shunts.",
+    "SCHEDULE - X (GUARANTEED TECHNICAL PARTICULAR OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS): 12. Transducers (i) Input CT or shunt or combination and potential divider (PT less)",
+    "SCHEDULE - X: 39 Details of meter design for which above BIS certification has been obtained : (i) Ratio of Ib to Imax Please provide"
+  ],
+  "PRODUCT BIS LISCENSE": [
+    "42 NAME PLATE AND MARKING: ... (xvii) ISI mark and license number",
+    "SCHEDULE - X: 38. BIS licence No. & dt. with its validity Please provide."
+  ],
+  "METER SERIAL NUMBER": [
+    "22.1 Readings to be downloaded with CMRI: The following minimum parameters should be downloaded by CMRI. i. Sr. No. of meter",
+    "34.3 The serial number of meter is to be indelibly engraved/laser –etched/marked on the base as well as the cover of the meter box, and can be easily viewed to check duplication attempts for the purpose of keeping track of meter seals with serial no. matching with that of meter.",
+    "34.2 The sealing screws shall be provided with patented lash wire tamper proof polycarbonate seals by the meter manufactures with additionally laser marked sr. no. matching with the meter sr. no., Purchaser logo and high rise logo of MPPKVVCL- INDORE. All the seals should be provided on front side only. Access to the working part should not be possible without breaking the seals.",
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX: 10. The boxes shall be specific to the meter mounted in it. Thus, the Serial Number of the meter should be indelibly engraved /marked on the base of meter box as well as on the cover of meter box."
+  ],
+  "INSPECTOR/CUSTOMER SEAL ON MASTER CARTONS(answer in yes or no)": [],
+  "ORIGINAL DLMS TYPE TEST REPORT REQUIRED FOR CUSTOMER APPROVAL(answer in yes or no)": [
+    "43 TESTS: (A) Type Test: The type test certificate for all tests as indicated in IS:13779-1999 (with latest amendments) and DLMS Conformance report as per IS:15959 (with latest amendments) shall be furnished along with the bid. Type test certificates from any one of the standard laboratories NABL accredited for particular equipment/test shall only be considered. Type test report, amongst other details, should contain the following information clearly: (i) Type of meter and display (ii) Class of Accuracy. Type test certificate from educational institute(s) will not be accepted. The type test certificate shall not be more than 24 months old as on the date of opening of bid.",
+    "ANNEXURE-V (D): VERIFICATION / TESTING OF METERS SUPPLIED: The selected samples shall be sent with complete details for type test and additional test/special tests and DLMS conformance test as per specification at CPRI, Bhopal /any third party NABL accredited test lab. The type test charges shall be borne and deposited by the supplier.",
+    "ANNEXURE-V (D): The payment of particular lot supplied against the respective DI‘s shall be made only after the sample meters are got tested satisfactorily in Type & DLMS conformance test /Acceptance tests at NABL accredited Lab and a confirmation from the Head of billing Cell in regard to submission and successful demonstration of billing interface with RMS/CCnB server of respective Discoms. In case of failure of sample meter in Type / Acceptance Tests and unsuccessful demonstration of billing interfaces, the payments of the lot(s) shall not be released."
+  ],
+  "SPECIFIC APPROVED MAKE OF BOX": [],
+  "METER ENCLOSURE TYPE": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC",
+    "SCHEDULE - I: Static whole current energy meter ... duly fitted in Hinge type meter box made of engineering plastic as per specification given in Annexure-V(B)"
+  ],
+  "METER ENCLOSURE": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC: 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731. Type test of material is required to be furnished along with the sample.",
+    "ANNEXURE-V (B): 2. The meter box should be unbreakable un-deformable and should withstand the temperature up to 140 deg. cent.",
+    "ANNEXURE-V (B): 3. Thickness of the base and cover should be at least 2 mm."
+  ],
+  "COLOR OF ENCLOSURE COVER": [
+    "SCHEDULE - X: 9. (e) Colour The meter cover shall be fully transparent.",
+    "ANNEXURE-V (B): 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731.",
+    "ANNEXURE-V (C): 14. Marking (A) For MPPKVVCL, Indore ... Color: Clear transparent (Color Less)"
+  ],
+  "COLOR OF METER": [],
+  "SPECIFIC APPROVED MAKE OF CT": [],
+  "SPECIFIC APPROVED MAKE OF TTB BETWEEN TENDER TO PPI": [],
+  "EXTERNAL CTs REQUIRED": [],
+  "TOD TIMING SLOTS": [
+    "22.1 Readings to be downloaded with CMRI: xii. TOD 1,2,---,6 Cum. KWh register(Programmable) xiii. TOD 1,2,---,6 MD register. in KW up to two decimal (Programmable) xiv. TOD 1,2,---,6 Billing MD registers for the last 6 months xv. TOD 1,2,---,6 Billing KWh registers for the last 6 months",
+    "SCHEDULE - X: 38.14 The meter shall be fully programmable by the user for TOD timing and billing dates etc. For security reasons the meter operating software should have at least ―two level write protection‖ against any modification/editing of the parameters, data, settings etc. except those required for billing data, TOD metering.",
+    "SCHEDULE - X: 42.1 The meter shall have the following additional features. 38.12 Provision shall be there to do the billing operation automatically at a predefined date by programming the meter."
+  ],
+  "TTB REQUIRED": [],
+  "GSM GPRS MODEM": [
+    "ANNEXURE-V (B): 4. Clearance of 30 mm shall be maintained from top and left side of the meter. A Clearance of 120 mm atleast may be provide at the any side of meter to place Modem of purchaser for automatic remote meter reading in future and also arrangement for hanging the modem be provided.",
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 2.3.4 Communication: ... (c) CMRI shall also support external IrDA, LPR, GSM/ GPRS/WLAN/ Blue Tooth Communication modules for use if required by MPMKVVCL at later stage."
+  ],
+  "MODEM CONFIGURATION": [],
+  "SYSTEM INTEGRATOR": [],
+  "APN": [],
+  "IP": [],
+  "PORT": [],
+  "GPRS Mode": [
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 2.3.4 Communication: ... (c) CMRI shall also support external IrDA, LPR, GSM/ GPRS/WLAN/ Blue Tooth Communication modules for use if required by MPMKVVCL at later stage."
+  ],
+  "SIM": [],
+  "CIU REQUIRED": [],
+  "DCU REQUIRED": [],
+  "GENERAL ACCESSORIES": [],
+  "OTHER ACCESSORIES(PlasticSeals or CrimpingLugs or Hologram)": [
+    "34.2 The sealing screws shall be provided with patented lash wire tamper proof polycarbonate seals by the meter manufactures with additionally laser marked sr. no. matching with the meter sr. no., Purchaser logo and high rise logo of MPPKVVCL- INDORE. All the seals should be provided on front side only. Access to the working part should not be possible without breaking the seals.",
+    "35 ADDITIONAL SEALS: The bidders shall be required to supply 5 nos. lash wire polycarbonate seals free of cost with each three phase meter, as per specification appended herewith as Schedule-II(C). The series of seal numbers shall be provided by the MPPKVVCL in the event of placement of order. The bidders are required to submit 5 (Five) Numbers samples of Poly Carbonate Numbered seals with the sample Meters for evaluation by the committee as per technical specification given in Schedule-II(C).",
+    "ANNEXURE-V (C) TECHNICAL SPECIFICATIONS OF LASH WIRE POLYCARBONATE METER SECURITY SEALS: 1. Seals should be made of high quality polycarbonate material and it should not be effected by boiling water etc. ... 2. The seal should be transparent clear. The seal should be of one- piece polycarbonate body consisting of capsule and locking anchor with integrated non- magnetic & non corrosive stainless steel sealing wire."
+  ],
+  "CUSTOMER SUPPLIED(Seals or Hologram or Others or Cust Suppld Token)": [
+    "35 ADDITIONAL SEALS: The bidders shall be required to supply 5 nos. lash wire polycarbonate seals free of cost with each three phase meter, as per specification appended herewith as Schedule-II(C). The series of seal numbers shall be provided by the MPPKVVCL in the event of placement of order.",
+    "ANNEXURE-V (C): Note:- Seal patent certificate shall be produced by the firms to ascertain the seals provided on the meter and with the meters are patented. The patented seals shall have mark of the patent seal manufacturer also in addition to the marking as per the above requirement."
+  ],
+  "COMMUNICATION CABLES": [
+    "ANNEXURE-V (E) 2.2 Physical Interface : 2.2.1 Interface between Meter & CMRI: The interface between a meter and CMRI consists of 2 parts. i) The universal optical sensor suitable for all make meters terminating into a 9 pin D type male connector with a cable of min. 500 mm+10 mm length with electrical circuit. ii) CMRI cable should have matching 9 pin D type female connector of min. 1500 mm +10mm length with electrical circuit.",
+    "ANNEXURE-V (E) 2.2.2 Interference between CMRI and Base computer station: Suitable cable for communication between CMRI and Base computer station shall be provided with the CMRI. This communication shall be serial RS232C/USB. On the BCS PC end of the cable a 9 pin D type female connector/USB shall be provided, USB is the preferred option as data can be transferred at a faster baud rate.",
+    "ANNEXURE-V (E) 2.2.3 Both connecting cables described above in 2.2.1 & 2.2.2 shall be made of flexible material and shall be shielded. The two ends of each type of cable shall be stress relieved."
+  ],
+  "ZIG": [],
+  "MOUNTING SCREWS": [
+    "27.5 All connection screws and washers should be tinned/ nickel-plated brass. The terminal screws shall not have pointed end at the bottom. All terminals shall have two screws. The terminals shall be properly bound in the insulating material of terminal block.",
+    "30 METER FIXING ARRANGEMENT: Every meter shall have at least three fixing holes one at the top and two at the bottom. The top hole shall be provided with a special clip at the back of the meter so that holding screw is not accessible after the fixing of the meters. The lower fixing screws shall be provided under the terminal block. The requisite fixing screws shall be supplied with each meter."
+  ],
+  "MOUNTING CLAMPS": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX: 5. The top cover of the meter box should be of Hinge type having at least 2 nos. U clamps to hold the cover with base with tamper proof sealing arrangement."
+  ],
+  "NUT & BOLTS": [],
+  "CMRI / HHU REQUIRED": [
+    "It shall be responsibility of the meter manufacturer to provide the required software and all the facilities and support required by the purchaser, to use the CMRI for reading and retrieving the data from the meter and to download the data to Base Computer on free of cost even after expiry of guarantee period.",
+    "22.1 Readings to be downloaded with CMRI: The following minimum parameters should be downloaded by CMRI. (list incl. Sr. No. of meter, Date & Time, Instantaneous current, Instantaneous voltage, ... )",
+    "The CMRI shall possess a specific serial number, which cannot be changed/ altered.",
+    "The Supplier shall supply Software (compatible with Windows 98 system and/or higher) and training, free of cost for the use of software at multiple data collection and at RMS Centres/Billing Centres of the utility.",
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 1. Scope: The hand held Common Meter Reading Instrument(CMRI) should be suitable to retrieve data stored on the meters of different make for dumping it on to a Base computer and getting a print out subsequently. The software/drivers etc shall be supplied with each CMRI on CD media.",
+    "SCHEDULE-I (PRICE & QUANTITY): Static whole current energy meter ... and 1 nos. CMRI with each lot of 2500 Meters or part thereof."
+  ],
+  "LAPTOPS": [],
+  "ACHOOK / REF METERS": [],
+  "VENDING STATIONS/PC": [],
+  "SERVER": [
+    "ANNEXURE-V (D): The payment of particular lot supplied against the respective DI‘s shall be made only after the sample meters are got tested satisfactorily in Type & DLMS conformance test /Acceptance tests at NABL accredited Lab and a confirmation from the Head of billing Cell in regard to submission and successful demonstration of billing interface with RMS/CCnB server of respective Discoms."
+  ],
+  "CONTROL CABLES": [],
+  "ANY OTHER ACCESSORY": [
+    "52.2 Each consignment shall be accompanied with a detailed list containing the following information. a) Name of the consignee b) Details of consignment c) Destination d) Total Weight of Consignment e) Handling and packing instruction f) Bill of material indicating contents of each package",
+    "ANNEXURE-V (E) 2.1.8 The CMRI shall be provided with a stylus holder and suitable holding strap for proper gripping."
+  ],
+  "SEAL PRINTING DETAILS": [
+    "
+============================================================
+{
+  "PROJECT CODE(A unique alphanumeric identifier assigned to each project for internal tracking and reference purposes. It is generally mentioned at the beginning of the RFP document or in the project summary section.)": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 52 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 53 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 54 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 55 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 56 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 57 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 58 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 59 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 60 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 61 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 62 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 63 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 64 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 65 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 66 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 67 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 68 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 69 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 70 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 71 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 72 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 73 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 74 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 75 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1405 due on 27.09.2019 for ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 76 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1405 due on 27.09.2019 for ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 77 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 78 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 79 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 80 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 81 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 82 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 83 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 84 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 85 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 86 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 87 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 88 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 89 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 90 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 91 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 92 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 93 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 94 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 95 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 96 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 97 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 98 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 99 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 100 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 101 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 102 of 103)",
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 103 of 103)"
+  ],
+  "PROJECT CATEGORY(Internal-This parameter indicates whether the project is internal, research-oriented, process improvement, or infrastructure-related, depending on internal usage)": [],
+  "PROJECT CATEGORY(Cust.Pr- It defines whether the project is customer-driven, client-specific, implementation, or service-based.)": [],
+  "PRODUCT DESCRIPTION": [
+    "PRICE SCHEDULE FOR – FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX. (Filled Online Only)",
+    "Static whole current energy meter With LCD display register and Optical communication port for Consumer Metering in high impact strength, non-hydroscopic flame retardant engineering plastic base and transparent meter cover conforming to IS:13779/1999 & IS:15959 with latest amendments and as per detailed technical specification given in Annexure-V (A) meeting all the minimum requirement specified in GTP appended with tender document and duly fitted in Hinge type meter box made of engineering plastic as per specification given in Annexure-V(B), 5nos. lash wire polycarbonate seals with each meter as per specification given in Annexure-V(C) and 1 nos. CMRI with each lot of 2500 Meters or part thereof.",
+    "DLMS Compliant Category- C-2, ISI marked Class-1.0",
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC: 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731. Type test of material is required to be furnished along with the sample.",
+    "ANNEXURE-V(C) TECHNICAL SPECIFICATIONS OF LASH WIRE POLYCARBONATE METER SECURITY SEALS: 1. Seals should be made of high quality polycarbonate material and it should not be effected by boiling water etc. The seal must be able to withstand harsh environment indirect sunlight exposure. The seal should withstand heat resistance test at least for two Hours at 147 degree Celsius."
+  ],
+  "CUSTOMER DELIVERY SCHEDULE": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "SCHEDULE – IV (B) PART “B”: COMMERCIAL INFORMATION: 6. DELIVERY PERIOD Whether agreeable to Purchaser‘s Delivery Clause."
+  ],
+  "DLMS / NON-DLMS": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)",
+    "The type test certificate for all tests as indicated in IS:13779-1999 (with latest amendments) and DLMS Conformance report as per IS:15959 (with latest amendments) shall be furnished along with the bid.",
+    "PRICE SCHEDULE FOR – FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) ... DLMS Compliant Category- C-2, ISI marked Class-1.0",
+    "ANNEXURE-V (D): VERIFICATION / TESTING OF METERS SUPPLIED: The selected samples shall be sent with complete details for type test and additional test/special tests and DLMS conformance test as per specification at CPRI, Bhopal /any third party NABL accredited test lab. The type test charges shall be borne and deposited by the supplier."
+  ],
+  "CT / PT RATIO": [
+    "28 CURRENT AND VOLTAGE CIRCUITS: ... PT less design shall be used for power supply to PCB. The meter design shall be based on CT or CT and shunt combination or shunts.",
+    "SCHEDULE - X (GUARANTEED TECHNICAL PARTICULAR OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS): 12. Transducers (i) Input CT or shunt or combination and potential divider (PT less)",
+    "SCHEDULE - X: 39 Details of meter design for which above BIS certification has been obtained : (i) Ratio of Ib to Imax Please provide"
+  ],
+  "PRODUCT BIS LISCENSE": [
+    "42 NAME PLATE AND MARKING: ... (xvii) ISI mark and license number",
+    "SCHEDULE - X: 38. BIS licence No. & dt. with its validity Please provide."
+  ],
+  "METER SERIAL NUMBER": [
+    "22.1 Readings to be downloaded with CMRI: The following minimum parameters should be downloaded by CMRI. i. Sr. No. of meter",
+    "34.3 The serial number of meter is to be indelibly engraved/laser –etched/marked on the base as well as the cover of the meter box, and can be easily viewed to check duplication attempts for the purpose of keeping track of meter seals with serial no. matching with that of meter.",
+    "34.2 The sealing screws shall be provided with patented lash wire tamper proof polycarbonate seals by the meter manufactures with additionally laser marked sr. no. matching with the meter sr. no., Purchaser logo and high rise logo of MPPKVVCL- INDORE. All the seals should be provided on front side only. Access to the working part should not be possible without breaking the seals.",
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX: 10. The boxes shall be specific to the meter mounted in it. Thus, the Serial Number of the meter should be indelibly engraved /marked on the base of meter box as well as on the cover of meter box."
+  ],
+  "INSPECTOR/CUSTOMER SEAL ON MASTER CARTONS(answer in yes or no)": [],
+  "ORIGINAL DLMS TYPE TEST REPORT REQUIRED FOR CUSTOMER APPROVAL(answer in yes or no)": [
+    "43 TESTS: (A) Type Test: The type test certificate for all tests as indicated in IS:13779-1999 (with latest amendments) and DLMS Conformance report as per IS:15959 (with latest amendments) shall be furnished along with the bid. Type test certificates from any one of the standard laboratories NABL accredited for particular equipment/test shall only be considered. Type test report, amongst other details, should contain the following information clearly: (i) Type of meter and display (ii) Class of Accuracy. Type test certificate from educational institute(s) will not be accepted. The type test certificate shall not be more than 24 months old as on the date of opening of bid.",
+    "ANNEXURE-V (D): VERIFICATION / TESTING OF METERS SUPPLIED: The selected samples shall be sent with complete details for type test and additional test/special tests and DLMS conformance test as per specification at CPRI, Bhopal /any third party NABL accredited test lab. The type test charges shall be borne and deposited by the supplier.",
+    "ANNEXURE-V (D): The payment of particular lot supplied against the respective DI‘s shall be made only after the sample meters are got tested satisfactorily in Type & DLMS conformance test /Acceptance tests at NABL accredited Lab and a confirmation from the Head of billing Cell in regard to submission and successful demonstration of billing interface with RMS/CCnB server of respective Discoms. In case of failure of sample meter in Type / Acceptance Tests and unsuccessful demonstration of billing interfaces, the payments of the lot(s) shall not be released."
+  ],
+  "SPECIFIC APPROVED MAKE OF BOX": [],
+  "METER ENCLOSURE TYPE": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC",
+    "SCHEDULE - I: Static whole current energy meter ... duly fitted in Hinge type meter box made of engineering plastic as per specification given in Annexure-V(B)"
+  ],
+  "METER ENCLOSURE": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX MADE OF ENGINEERING PLASTIC: 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731. Type test of material is required to be furnished along with the sample.",
+    "ANNEXURE-V (B): 2. The meter box should be unbreakable un-deformable and should withstand the temperature up to 140 deg. cent.",
+    "ANNEXURE-V (B): 3. Thickness of the base and cover should be at least 2 mm."
+  ],
+  "COLOR OF ENCLOSURE COVER": [
+    "SCHEDULE - X: 9. (e) Colour The meter cover shall be fully transparent.",
+    "ANNEXURE-V (B): 1. The meter box shall be weather proof, tamper proof and made of transparent engineering plastic conforming to IS: 11731.",
+    "ANNEXURE-V (C): 14. Marking (A) For MPPKVVCL, Indore ... Color: Clear transparent (Color Less)"
+  ],
+  "COLOR OF METER": [],
+  "SPECIFIC APPROVED MAKE OF CT": [],
+  "SPECIFIC APPROVED MAKE OF TTB BETWEEN TENDER TO PPI": [],
+  "EXTERNAL CTs REQUIRED": [],
+  "TOD TIMING SLOTS": [
+    "22.1 Readings to be downloaded with CMRI: xii. TOD 1,2,---,6 Cum. KWh register(Programmable) xiii. TOD 1,2,---,6 MD register. in KW up to two decimal (Programmable) xiv. TOD 1,2,---,6 Billing MD registers for the last 6 months xv. TOD 1,2,---,6 Billing KWh registers for the last 6 months",
+    "SCHEDULE - X: 38.14 The meter shall be fully programmable by the user for TOD timing and billing dates etc. For security reasons the meter operating software should have at least ―two level write protection‖ against any modification/editing of the parameters, data, settings etc. except those required for billing data, TOD metering.",
+    "SCHEDULE - X: 42.1 The meter shall have the following additional features. 38.12 Provision shall be there to do the billing operation automatically at a predefined date by programming the meter."
+  ],
+  "TTB REQUIRED": [],
+  "GSM GPRS MODEM": [
+    "ANNEXURE-V (B): 4. Clearance of 30 mm shall be maintained from top and left side of the meter. A Clearance of 120 mm atleast may be provide at the any side of meter to place Modem of purchaser for automatic remote meter reading in future and also arrangement for hanging the modem be provided.",
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 2.3.4 Communication: ... (c) CMRI shall also support external IrDA, LPR, GSM/ GPRS/WLAN/ Blue Tooth Communication modules for use if required by MPMKVVCL at later stage."
+  ],
+  "MODEM CONFIGURATION": [],
+  "SYSTEM INTEGRATOR": [],
+  "APN": [],
+  "IP": [],
+  "PORT": [],
+  "GPRS Mode": [
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 2.3.4 Communication: ... (c) CMRI shall also support external IrDA, LPR, GSM/ GPRS/WLAN/ Blue Tooth Communication modules for use if required by MPMKVVCL at later stage."
+  ],
+  "SIM": [],
+  "CIU REQUIRED": [],
+  "DCU REQUIRED": [],
+  "GENERAL ACCESSORIES": [],
+  "OTHER ACCESSORIES(PlasticSeals or CrimpingLugs or Hologram)": [
+    "34.2 The sealing screws shall be provided with patented lash wire tamper proof polycarbonate seals by the meter manufactures with additionally laser marked sr. no. matching with the meter sr. no., Purchaser logo and high rise logo of MPPKVVCL- INDORE. All the seals should be provided on front side only. Access to the working part should not be possible without breaking the seals.",
+    "35 ADDITIONAL SEALS: The bidders shall be required to supply 5 nos. lash wire polycarbonate seals free of cost with each three phase meter, as per specification appended herewith as Schedule-II(C). The series of seal numbers shall be provided by the MPPKVVCL in the event of placement of order. The bidders are required to submit 5 (Five) Numbers samples of Poly Carbonate Numbered seals with the sample Meters for evaluation by the committee as per technical specification given in Schedule-II(C).",
+    "ANNEXURE-V (C) TECHNICAL SPECIFICATIONS OF LASH WIRE POLYCARBONATE METER SECURITY SEALS: 1. Seals should be made of high quality polycarbonate material and it should not be effected by boiling water etc. ... 2. The seal should be transparent clear. The seal should be of one- piece polycarbonate body consisting of capsule and locking anchor with integrated non- magnetic & non corrosive stainless steel sealing wire."
+  ],
+  "CUSTOMER SUPPLIED(Seals or Hologram or Others or Cust Suppld Token)": [
+    "35 ADDITIONAL SEALS: The bidders shall be required to supply 5 nos. lash wire polycarbonate seals free of cost with each three phase meter, as per specification appended herewith as Schedule-II(C). The series of seal numbers shall be provided by the MPPKVVCL in the event of placement of order.",
+    "ANNEXURE-V (C): Note:- Seal patent certificate shall be produced by the firms to ascertain the seals provided on the meter and with the meters are patented. The patented seals shall have mark of the patent seal manufacturer also in addition to the marking as per the above requirement."
+  ],
+  "COMMUNICATION CABLES": [
+    "ANNEXURE-V (E) 2.2 Physical Interface : 2.2.1 Interface between Meter & CMRI: The interface between a meter and CMRI consists of 2 parts. i) The universal optical sensor suitable for all make meters terminating into a 9 pin D type male connector with a cable of min. 500 mm+10 mm length with electrical circuit. ii) CMRI cable should have matching 9 pin D type female connector of min. 1500 mm +10mm length with electrical circuit.",
+    "ANNEXURE-V (E) 2.2.2 Interference between CMRI and Base computer station: Suitable cable for communication between CMRI and Base computer station shall be provided with the CMRI. This communication shall be serial RS232C/USB. On the BCS PC end of the cable a 9 pin D type female connector/USB shall be provided, USB is the preferred option as data can be transferred at a faster baud rate.",
+    "ANNEXURE-V (E) 2.2.3 Both connecting cables described above in 2.2.1 & 2.2.2 shall be made of flexible material and shall be shielded. The two ends of each type of cable shall be stress relieved."
+  ],
+  "ZIG": [],
+  "MOUNTING SCREWS": [
+    "27.5 All connection screws and washers should be tinned/ nickel-plated brass. The terminal screws shall not have pointed end at the bottom. All terminals shall have two screws. The terminals shall be properly bound in the insulating material of terminal block.",
+    "30 METER FIXING ARRANGEMENT: Every meter shall have at least three fixing holes one at the top and two at the bottom. The top hole shall be provided with a special clip at the back of the meter so that holding screw is not accessible after the fixing of the meters. The lower fixing screws shall be provided under the terminal block. The requisite fixing screws shall be supplied with each meter."
+  ],
+  "MOUNTING CLAMPS": [
+    "ANNEXURE-V (B) TECHNICAL SPECIFICATION OF HINGE TYPE METER BOX: 5. The top cover of the meter box should be of Hinge type having at least 2 nos. U clamps to hold the cover with base with tamper proof sealing arrangement."
+  ],
+  "NUT & BOLTS": [],
+  "CMRI / HHU REQUIRED": [
+    "It shall be responsibility of the meter manufacturer to provide the required software and all the facilities and support required by the purchaser, to use the CMRI for reading and retrieving the data from the meter and to download the data to Base Computer on free of cost even after expiry of guarantee period.",
+    "22.1 Readings to be downloaded with CMRI: The following minimum parameters should be downloaded by CMRI. (list incl. Sr. No. of meter, Date & Time, Instantaneous current, Instantaneous voltage, ... )",
+    "The CMRI shall possess a specific serial number, which cannot be changed/ altered.",
+    "The Supplier shall supply Software (compatible with Windows 98 system and/or higher) and training, free of cost for the use of software at multiple data collection and at RMS Centres/Billing Centres of the utility.",
+    "ANNEXURE-V (E) TECHNICAL SPECIFICATION OF COMMON METER READING INSTRUMENT: 1. Scope: The hand held Common Meter Reading Instrument(CMRI) should be suitable to retrieve data stored on the meters of different make for dumping it on to a Base computer and getting a print out subsequently. The software/drivers etc shall be supplied with each CMRI on CD media.",
+    "SCHEDULE-I (PRICE & QUANTITY): Static whole current energy meter ... and 1 nos. CMRI with each lot of 2500 Meters or part thereof."
+  ],
+  "LAPTOPS": [],
+  "ACHOOK / REF METERS": [],
+  "VENDING STATIONS/PC": [],
+  "SERVER": [
+    "ANNEXURE-V (D): The payment of particular lot supplied against the respective DI‘s shall be made only after the sample meters are got tested satisfactorily in Type & DLMS conformance test /Acceptance tests at NABL accredited Lab and a confirmation from the Head of billing Cell in regard to submission and successful demonstration of billing interface with RMS/CCnB server of respective Discoms."
+  ],
+  "CONTROL CABLES": [],
+  "ANY OTHER ACCESSORY": [
+    "52.2 Each consignment shall be accompanied with a detailed list containing the following information. a) Name of the consignee b) Details of consignment c) Destination d) Total Weight of Consignment e) Handling and packing instruction f) Bill of material indicating contents of each package",
+    "ANNEXURE-V (E) 2.1.8 The CMRI shall be provided with a stylus holder and suitable holding strap for proper gripping."
+  ],
+  "SEAL PRINTING DETAILS": [
+    "ANNEXURE-V (C) TECHNICAL SPECIFICATIONS OF LASH WIRE POLYCARBONATE METER SECURITY SEALS: 5. The seal should have high rise molded Logo of Discoms copy of it is enclosed and Thermo engraved sequential unique alphanumeric 7 digit serial numbers on the main body and on the cap. The sequence serial nos, logo & color if any shall be intimated separately.",
+    "The serial nos. should be Thermo engraved printed in highly visible contrast such a way that the same can not be manipulated by using any tool or by any chemical reactions. This should be distinct and can be easy to read without using lens. The locking cap should be same serial no thermo engraved printed in highly visible contrast.",
+    "ANNEXURE-V (C) MARKING (A) For MPPKVVCL, Indore: Logo of M.P.P.K.V.V. Co.Ltd : S.NO. From ----------- To ------------ to be provided on main body of seal and top cap. Color: Clear transparent (Color Less). On other side of main body: WZ INDORE",
+    "ANNEXURE-V (C) Packaging: The seal should be supplied in packet of 100 seals. Each packet shall be labeled for following information. . Logo details . Serial Number Range . Quantity"
+  ],
+  "LITERATURE / USER MANUAL(answer example-yes in soft copy)": [
+    "50.2 List of drawings and documents: (ii) Technical leaflets (user‘s manual) giving operating instructions.",
+    "50.6 Sets of operating manuals/technical leaflets per 100 meters shall be supplied to each consignee in the first instance of supply. Additional copies of sets of operating manuals/technical leaflets in the numbers as may be desired by the purchaser shall have to be supplied to the consignee or field officers.",
+    "ANNEXURE-V (E) 6. Drawing & Technical Literature: One set of drawing, descriptive literature and instructions manual for operation of CMRI being supplied shall be enclosed with the offer.",
+    "The Supplier shall supply Software (compatible with Windows 98 system and/or higher) and training, free of cost for the use of software at multiple data collection and at RMS Centres/Billing Centres of the utility."
+  ],
+  "BCS & CMRI S/W CDs QTY. / RATIO": [
+    "ANNEXURE-V (E) 1. Scope: The hand held Common Meter Reading Instrument(CMRI) ... The software/drivers etc shall be supplied with each CMRI on CD media.",
+    "SCHEDULE-I ( PRICE & QUANTITY): ... and 1 nos. CMRI with each lot of 2500 Meters or part thereof."
+  ],
+  "TEST CERTIFICATE (HARD/SOFT)": [
+    "43 TESTS: (A) Type Test: The type test certificate for all tests as indicated in IS:13779-1999 (with latest amendments) and DLMS Conformance report as per IS:15959 (with latest amendments) shall be furnished along with the bid. Type test certificates from any one of the standard laboratories NABL accredited for particular equipment/test shall only be considered. Type test report, amongst other details, should contain the following information clearly: (i) Type of meter and display (ii) Class of Accuracy. Type test certificate from educational institute(s) will not be accepted. The type test certificate shall not be more than 24 months old as on the date of opening of bid.",
+    "(E) Routine Tests: All the routine tests as stipulated in IS:13779 and in addition tamper and fraud protection tests as per TS shall be carried out and test certificates shall be furnished for approval of the Purchaser.",
+    "44 TEST FACILITIES AVAILABLE WITH THE MANUFACTURER: The tests shall be carried out as per relevant Standards and test certificates shall be furnished for approval. The Supplier shall indicate the details of the equipment available with him for carrying out the various tests as per relevant Standards."
+  ],
+  "ROUTINE TEST REPORT - SOFT COPY(required or not required)": [
+    "50.7 One set of routine test certificates shall accompany each dispatched consignment.",
+    "(E) Routine Tests: All the routine tests as stipulated in IS:13779 and in addition tamper and fraud protection tests as per TS shall be carried out and test certificates shall be furnished for approval of the Purchaser."
+  ],
+  "ANTENNA / SIM": [
+    "ANNEXURE-V (B) 4. Clearance of 30 mm shall be maintained from top and left side of the meter. A Clearance of 120 mm atleast may be provide at the any side of meter to place Modem of purchaser for automatic remote meter reading in future and also arrangement for hanging the modem be provided.",
+    "ANNEXURE-V (E) 2.3.4 Communication: (c) CMRI shall also support external IrDA, LPR, GSM/ GPRS/WLAN/ Blue Tooth Communication modules for use if required by MPMKVVCL at later stage."
+  ],
+  "APPROVALS REQUIRED(for GTP and Name Plate and Drawing)": [
+    "50.5 The successful Supplier shall, within 2 weeks of notification of award of Purchase Order, submit three sets of final versions of all the drawings as stipulated in the Purchase Order for Purchaser‘s approval. The Purchaser shall communicate his comments/ approval on the drawings to the Supplier within two weeks. The Supplier shall, if necessary, modify the drawings and resubmit three copies of the modified drawings for approval.",
+    "42 NAME PLATE AND MARKING: Every meter shall have a name plate clearly visible and indelible and distinctly marked in accordance with IS:13779 (latest version). The following information should appear on the name plate affixed on to the meter:- (i) Manufacturer‘s name or trade-mark and place of manufacture. (ii) Designation of type (iii) Number of phases and number of wires for which the meter is suitable. (iv) Guarantee period – 5 years from the date of commissioning or 5-1/2 years from the date of supply , whichever occurs first. (v) Purchase Order No. & Date. (vi) Property of MPPKVVCL. (vii) Bar coding of SN, Month & Year of manufacture (viii) Sign of Insulation Class (ix) Connection diagram (x) Serial number, year and month of manufacture (xi) Principal unit in which the meter records Reference voltage (xii) Basic current and rated maximum current (xiii) Reference frequency in Hz (xiv) Meter constant (Imp/KWh) (xv) Accuracy class (xvi) Reference tamperature (xvii) ISI mark and license number",
+    "50.4 Approval of drawings by Purchaser shall not absolve the Supplier of his responsibility and liability for ensuring correctness and correct interpretation of the drawings for meeting the requirements of the latest revision of application standards, rules and codes of practices."
+  ],
+  "ANY RELEVANT MAIL WITH TENDER DEPARTMENT BETWEEN TENDER TO PPI": [],
+  "ULTRASONIC WELDING(required or not required)": [],
+  "CHEMICAL WELDING(required or not required)": [],
+  "WARRANTY/ GUARANTEE PERIOD": [
+    "42. (iv) Guarantee period – 5 years from the date of commissioning or 5-1/2 years from the date of supply , whichever occurs first.",
+    "51 GUARANTEE: The Meters and CMRIs are to be guaranteed for 5½ years from the date of supply. The Power battery of the CMRI shall however be guaranteed for 2 Years from the date of supply."
+  ],
+  "SCOPE OF WORK (SUPPLY / INSTALLATION)": [
+    "PRICE SCHEDULE FOR – FOR SUPPLY OF DLMS COMPLIANT LT THREE PHASE WHOLE CURRENT STATIC ENERGY METERS (10-40A) WITH OPTICAL COMMUNICATION PORT DULY FITTED IN METER BOX.",
+    "46 SAMPLE: Sample before Commencement of supplies: The Supplier shall submit sample of offered meter along with the meter box having all the features conforming to the prescribed specification for our approval before commencement of supply."
+  ],
+  "SCOPE OF PROJECT": [
+    "TS No. MD / WZ / 06 / PUR / 1471 due on 05.03.2021 for Supply of ISI Marked, DLMS Complaint 10-40 Amp Energy Meter fitted in Box (Page 51 of 103)"
+  ],
+  "ACCESSORIES TO BE BILLED(CMRI or HHT or Modem or Relay)": [
+    "SCHEDULE-I ( PRICE & QUANTITY): ... and 1 nos. CMRI with each lot of 2500 Meters or part thereof.",
+    "35 ADDITIONAL SEALS: The bidders shall be required to supply 5 nos. lash wire polycarbonate seals free of cost with each three phase meter, as per specification appended herewith as Schedule-II(C)."
+  ],
+  "METER INSTALLATION LOCATION(Coastal or Non-Coastal)": [],
+  "SPECIAL REQUIREMENTS": [
+    "shall continuously transmit the data until an acknowledgement is received from the SBM (Spot Billing Machine). The manufacturer shall provide the protocol and other information to interpret the transmitted billing data. The data storage inside the CMRI and communication of CMRI with the meter shall be encrypted so that there is no possibility of tampering with the downloaded data.",
+    "It shall be responsibility of the meter manufacturer to provide the required software and all the facilities and support required by the purchaser, to use the CMRI for reading and retrieving the data from the meter and to download the data to Base Computer on free of cost even after expiry of guarantee period.",
+    "23 MAXIMUM DEMAND REGISTRATION AND MD RESETS: The Meter shall continuously monitor and calculate the maximum demand at the point of supply, during any consecutive 15 minutes during the calendar month as per sliding window principle with sub integration period not greater than 5 minutes. It shall store the maximum demand with date and time, when it occurred. The maximum demand shall automatically reset at 24.00 Hrs of the last date of each calendar month for which minimum 30 years calendar shall be programmed by the manufacturer.",
+    "24 REAL TIME CLOCK AND BATTERY: The MD integration cycle shall be on the basis of Real time clock of the meter. The maximum drift in real time clock of the meter shall not exceed ± 1 minutes per year and crystal should be temperature compensated for temperature range of 0oC to 50oC. A lithium battery of adequate storage energy shall be used for energy supply to real time clock during no voltage or power off condition. The metering data stated above including integration etc shall be independent of battery. The minimum life of battery should be ten years.",
+    "25 CALIBRATION: The meters should be software based factory calibrated and there shall not be any mechanical adjustment in calibration after freezing the parameters at works. This is to ensure that the meter cannot be calibrated at site.",
+    "26 CONSTRUCTION: Meter shall be designed and constructed to be capable of withstanding all severe stresses and vibration and dust environments likely to be encountered in actual field conditions. All parts that are likely to develop corrosion shall be effectively protected against corrosion by providing suitable protective coating.",
+    "27.8 TERMINAL BLOCK COVER:- The terminal block cover for the energy meters shall be provided transparent type having hinge, which can be sealed independently of the meter cover. The Extended Terminal Block Cover (ETBC) shall have a clear space of at least 30mm, thus allowing sufficient clearance space for inserting cables. ... There shall be provision of fixing of seals so that screws cannot be loosened without breaking the seals. The terminals shall not be accessible without removing the seal(s) of terminal cover when energy meter is mounted on the meter board / box.",
+    "36 TAMPER AND FRAUD PROTECTION: Logics for design of various tampers, the value of voltage, current, time etc. to be selected for design of tamper shall be submitted to the purchaser for necessary approval. (The last tamper date and time of occurrence and tamper counts must appear in the DISPLAY and rest of the details in VIEW PARAMETERS). The meter shall record and store last 200 events of tampers (occurrence + restoration) along with date and time of occurrence and restoration of each and every event. The event recording shall be compartment wise and roll over type i.e. it shall always maintain record of last 200 events occurred of selected tamper for logging. The tamper information shall be available along with date & time of occurrence and restoration of the event and phase indication on which tamper was attempted.",
+    "37 LED INDICATIONS : The following indications must be provided on the meter: (i) KWh indicator for Meter calibration - Red (Calibration LED-Imp/KWh) (ii) Input and output reversal - ICON on LCD Indication / current reversal (iii) Earth Tamper indication - Icon on LCD (iv) Power supply ON and Phase indication - ICON on LCD for line1, 2 & 3. All the LEDs shall be of low power consumption and distinctly visible from distance. Except KWh indicator, all the other indications may be provided as Icon on backlit LCD.",
+    "38 SALIENT FEATURES: The meter shall have the following additional features. 38.1 The meter shall be compact in design. ... 38.7 The meter shall make use of Non Volatile Memory capable of storing & retaining all the data required to be stored, without the help of any power source or battery back up. 38.15 The meter shall conform to the degree of protection IP 51 of IS: 12063/IEC: 529 for protection against ingress of dust, moisture and vermin‘s."
+  ],
+  "PROCESS FEEDBACK (BY P.E.)": []
+}
+============================================================
